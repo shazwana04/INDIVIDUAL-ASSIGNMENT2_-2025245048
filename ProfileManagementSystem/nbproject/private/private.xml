@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/ProfileManagementSystem/web/index.html</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/ProfileManagementSystem/web/viewProfiles.jsp</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/ProfileManagementSystem/web/profile.jsp</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/ProfileManagementSystem/src/java/servlet/ProfileServlet.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/ProfileManagementSystem/src/java/servlet/ViewProfileServlet.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/ProfileManagementSystem/src/java/servlet/DeleteProfileServlet.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/ProfileManagementSystem/src/java/db/DBConnection.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/ProfileManagementSystem/web/style.css</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/ProfileManagementSystem/src/java/servlet/EditProfileServlet.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/ProfileManagementSystem/web/editProfile.jsp</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/ProfileManagementSystem/src/java/bean/ProfileBean.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/ProfileManagementSystem/web/profile-style.css</file>
+        </group>
+    </open-files>
+</project-private>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Profile Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <h1>Profile Management System</h1>
+        <p>Please fill in your profile information.</p>
+
+        <form action="ProfileServlet" method="post">
+
+           <label>&#128100; Full Name</label>
+           <input type="text" name="name" placeholder="Enter full name" required>
+
+           <label># Student ID</label>
+           <input type="text" name="studentID" placeholder="Enter student ID" required>
+
+           <label>&#10047; Programme</label>
+           <input type="text" name="programme" placeholder="Enter programme" required>
+
+           <label>&#9993; Email</label>
+           <input type="email" name="email" placeholder="Enter email" required>
+
+           <label>&#9733; Hobbies</label>
+           <input type="text" name="hobbies" placeholder="Enter hobbies">
+
+           <label>&#9998; Self Introduction</label>
+           <textarea name="introduction" placeholder="Introduce yourself"></textarea>
+
+           <button type="submit">Submit Profile</button>
+           
+        </form>
+
+    </div>
+</div>
+
+</body>
+</html>

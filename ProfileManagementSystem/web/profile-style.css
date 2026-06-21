@@ -1,0 +1,375 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, #fde2e4, #fff4cc, #d9f99d);
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    margin: 45px auto;
+}
+
+.card, .form-box {
+    max-width: 480px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 28px;
+    border: 4px double #F5BBBB;
+    box-shadow: 0 0 0 4px #C4D99C, 0 10px 30px rgba(0,0,0,0.12);
+}
+
+h1 {
+    color: #144310;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #333;
+    font-size: 15px;
+}
+
+b {
+    color: #144310;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+a {
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    opacity: 0.85;
+}
+
+/* FILTER */
+.filter-box {
+    background: white;
+    padding: 18px;
+    border-radius: 20px;
+    border: 3px solid #F5BBBB;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+    margin-bottom: 25px;
+}
+
+.filter-box form {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.filter-box input {
+    margin: 0;
+    flex: 1;
+}
+
+/* FILTER + RESET BUTTON FIX */
+.filter-box .small-btn,
+.filter-box .reset-btn {
+    width: 115px !important;
+    height: 44px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+
+    display: inline-flex !important;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #F53064 !important;
+    color: white !important;
+
+    border: none !important;
+    border-radius: 12px;
+    text-decoration: none;
+
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    font-family: Arial, sans-serif;
+
+    box-sizing: border-box;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.filter-box .small-btn:hover,
+.filter-box .reset-btn:hover {
+    opacity: 0.9;
+}
+
+/* TABLE */
+.table-card {
+    background: white;
+    padding: 22px;
+    border-radius: 22px;
+    border: 4px double #F5BBBB;
+    box-shadow: 0 0 0 5px #C4D99C, 0 12px 30px rgba(0,0,0,0.18);
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+th {
+    background: #FAF8E0;
+    color: #144310;
+    font-weight: bold;
+}
+
+th, td {
+    padding: 14px;
+    border: 1.5px solid #dedede;
+    text-align: left;
+    font-size: 14px;
+}
+
+tr:nth-child(even) {
+    background-color: #fffaf2;
+}
+
+/* FORM */
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #144310;
+    font-size: 12px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 13px;
+    margin-top: 6px;
+    border-radius: 14px;
+    border: 1px solid #d9e2d0;
+    background-color: #f8faf4;
+    box-sizing: border-box;
+}
+
+textarea {
+    height: 110px;
+    resize: none;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 15px;
+
+    background: #144310;
+    color: white;
+
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* BUTTONS */
+.add-btn,
+.view-btn {
+    display: inline-block;
+    background-color: #F50364;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.edit-btn {
+    display: inline-block;
+    width: 90px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    background-color: #C4D99C;
+    color: #144310;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    box-sizing: border-box;
+    
+    margin-bottom: 15px;
+}
+
+.delete-btn {
+    display: inline-block;
+    width: 90px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    background-color: #F5BBBB;
+    color: #730B35;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    box-sizing: border-box;
+}
+
+.action-links {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.link-btn {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 15px;
+    background: linear-gradient(90deg, #EEADB8, #C4D99C);
+    color: #064e1f;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.link-btn:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* SINGLE PROFILE PAGE */
+.single-profile-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.single-profile-card {
+    width: 430px;
+    background: #ffffff;
+    padding: 38px;
+    border-radius: 28px;
+    border: 4px double #F5BBBB;
+    box-shadow: 0 0 0 4px #C4D99C, 0 10px 30px rgba(0,0,0,0.12);
+}
+
+.profile-name {
+    color: #144310;
+    font-size: 34px;
+    font-weight: 800;
+    margin: 0 0 8px 0;
+    text-align: left;
+}
+
+.profile-programme {
+    color: #EEADB8;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: 0;
+    text-align: left;
+}
+
+.heart {
+    color: #EEADB8;
+    font-size: 20px;
+    margin: 12px 0 20px 0;
+}
+
+.profile-info-box {
+    border: 1.5px solid #d9e2d0;
+    border-radius: 15px;
+    padding: 15px;
+    margin-bottom: 15px;
+    background: #ffffff;
+}
+
+.profile-info-box span {
+    font-size: 11px;
+    font-weight: bold;
+    color: #144310;
+    letter-spacing: 1px;
+}
+
+.profile-info-box p {
+    margin: 8px 0 0 0;
+    color: #144310;
+    font-size: 14px;
+    text-align: left;
+}
+
+.single-profile-card h2 {
+    color: #144310;
+    font-size: 20px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+}
+
+.hobby-badge {
+    display: inline-block;
+    background: #E4FAE1;
+    color: #144310;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.about-me-box {
+    min-height: 120px;
+    border: 1.5px solid #d9e2d0;
+    border-radius: 15px;
+    padding: 15px;
+    color: #144310;
+    background: #ffffff;
+    margin-top: 8px;
+}
+
+.profile-view-btn {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background: #F53064;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 15px;
+    font-weight: bold;
+    box-sizing: border-box;
+}
+
+.profile-view-btn:hover {
+    opacity: 0.9;
+}
+
+.back-btn {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+
+    padding: 14px;
+    margin-top: 5px;
+
+    background-color: #E4FAE1;
+    color: #144310;
+
+    border-radius: 15px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.back-btn:hover {
+    opacity: 0.9;
+}
